@@ -14,7 +14,7 @@ As a prospective user, I want to be able to sign-up with a unique username, a pa
 
 ### Sub Stories:
 * Upon registration, system must check for username uniqueness
-* System must store passwords securely, store usernames, and store an email address per registration
+* System must store passwords securely, store usernames, and store an email address(domain appended to the username) per registration
 * Upon logging in, system must be communicate with MTA/Backend Server accordingly
 
 ### Task Breakdown
