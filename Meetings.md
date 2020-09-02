@@ -10,3 +10,4 @@ This is the home of our meeting minutes.
 * Discussion and editing of the SRS
 * Review of README
 * Review of user stories
+* Assign issues to write user stories for features defined in SRS
