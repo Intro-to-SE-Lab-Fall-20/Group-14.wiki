@@ -27,4 +27,27 @@ As a prospective user, I want to be able to sign-up with a unique username, a pa
 1. A unregistered user must be able to register with a unique username and a password
 2. Once registered, must be able to log in with a username and password
 3. Be able to navigate to the main mail page (or placeholder pending User Story 2)
- 
+
+## User Story 2: Composing, Editing, and Sending an Email
+
+
+As a prospective user, I want to be compose an email, edit it, and send it to another user.
+
+### Priority: High
+### Risk: Moderate
+### Core Feature
+### Story Points:
+
+### Sub Stories:
+* 
+* 
+* 
+
+### Task Breakdown
+* 
+* 
+* 
+* 
+
+### Acceptance Test:
+1. 
