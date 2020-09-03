@@ -11,3 +11,6 @@ This is the home of our meeting minutes.
 * Review of README
 * Review of user stories
 * Assign issues to write user stories for features defined in SRS
+
+## Meeting 3 - 9/2/2020
+* Will and Rajeev met to go over how GitHub works and is being used for the project
