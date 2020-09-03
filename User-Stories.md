@@ -29,7 +29,7 @@ As a prospective user, I want to be able to sign-up with a unique username, a pa
 ## User Story 2: Composing, Editing, and Sending an Email
 
 
-As a prospective user, I want to be compose an email, edit it, and send it to another user.
+As a prospective user, I want to be able to compose an email, edit it, and send it to another user.
 
 ### Priority: High
 ### Risk: Moderate
@@ -53,3 +53,30 @@ As a prospective user, I want to be compose an email, edit it, and send it to an
 2. The fields on the form allow for all the editing that the user needs.
 3. The user can attach files to the email.
 4. The sent emails reach their intended reciever.
+
+
+
+## User Story 3: Forwarding an Email
+
+
+As a prospective user, I want to be able to forward an email to another user.
+
+### Priority: Medium
+### Risk: Low
+### Core Feature
+### Story Points:
+
+### Sub Stories:
+* The user should be presented with a form for composing an email with the subject line and content box filled with the contents from the email to be forwarded.
+* The field for the recipient's email address should be left blank to allow the user to enter the address of his intended recipient.
+* The user should be able to edit the email and add attachments as described in User Story 2.
+* The system should communicate with the MTA/backend appropriately when the user sends the email.
+
+### Task Breakdown
+* Create a function for opening a form for composing an email and inserting the subject and content of the original email into the form.
+
+### Acceptance Test:
+1. The correct form for composing an email appears with the content box and subject line filled when the forward button is pushed.
+2. The field for the recipient is not filled.
+3. The user can still edit and attach files to the email.
+4. The forwarded emails reach their intended receiver.
