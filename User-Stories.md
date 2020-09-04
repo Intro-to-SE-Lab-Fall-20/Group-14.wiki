@@ -80,3 +80,28 @@ As a prospective user, I want to be able to forward an email to another user.
 2. The field for the recipient is not filled.
 3. The user can still edit and attach files to the email.
 4. The forwarded emails reach their intended receiver.
+
+
+
+## User Story 4: Viewing and Searching
+
+
+As a prospective user, I want to be able to search through the emails and view them.
+
+### Priority: High
+### Risk: Low
+### Core Feature
+### Story Points:
+
+### Sub Stories:
+* Upon logging in, user must be provided with a text box to search for a specific keyword that could mail id/name/etc.
+* Upon searching, the system should communicate with the database and the user should be able to view the required information and access it.
+
+### Task Breakdown
+* Create a field for text box for searching.
+* Write script to handle the calls from the database.
+
+### Acceptance Test:
+1. A valid user should be able to enter a keyword in the text box.
+2. On clicking the search button, emails having the keyword should be displayed.
+3. On clicking any of the results, it should be accessed and viewed. 
