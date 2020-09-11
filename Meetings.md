@@ -14,3 +14,9 @@ This is the home of our meeting minutes.
 
 ## Meeting 3 - 9/2/2020
 * Will and Rajeev met to go over how GitHub works and is being used for the project
+
+## Meeting 4 - 9/10/2020
+* Reviewed languages & platforms
+* Came up with list of more issues to assign
+* Decided on the sequence of goals/features
+* Reviewed Sprint 2 rubric
