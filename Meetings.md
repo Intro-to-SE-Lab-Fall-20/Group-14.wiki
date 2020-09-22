@@ -20,3 +20,12 @@ This is the home of our meeting minutes.
 * Came up with list of more issues to assign
 * Decided on the sequence of goals/features
 * Reviewed Sprint 2 rubric
+
+## Meeting 5 - 9/21/2020
+* Looked over Sprint 2 rubric
+* Discussed looking into using pug
+* Planned to do sequence diagram
+
+## Meeting 6 - 9/22/2020
+* Planned to do class diagram
+* Discussed end goal for sprint 2
