@@ -10,7 +10,7 @@ As a prospective user, I want to be able to sign-up with a unique username, a pa
 
 ### Sub Stories:
 * Upon registration, system must check for username uniqueness
-* System must store passwords securely, store usernames, and store an email address (domain appended to the username) per registration
+* System must store passwords, store usernames, and store an email address (domain appended to the username) per registration
 * Upon logging in, system must be communicate with MTA/Backend Server accordingly
 
 ### Task Breakdown
@@ -39,20 +39,17 @@ As a prospective user, I want to be able to compose an email, edit it, and send 
 ### Sub Stories:
 * The user should be presented with a form for composing an email.
 * The user should be able to make as many changes to the form as they wish.
-* The user should be able to attach files to the email.
 * The system should communicate with the MTA/backend appropriately when the user sends the email.
 
 ### Task Breakdown
 * Create the form for email composition.
 * Make sure the form is shown to the user at the right time.
-* Create a field in the form for attaching files.
 * Write script to handle communicating with the MTA.
 
 ### Acceptance Test:
-1. The correct form for composing an email appears when the compose button is pushed.
+1. The correct form for composing an email appears when the compose button is clicked.
 2. The fields on the form allow for all the editing that the user needs.
-3. The user can attach files to the email.
-4. The sent emails reach their intended reciever.
+3. The sent emails reach their intended receiver.
 
 
 
@@ -69,7 +66,7 @@ As a prospective user, I want to be able to forward an email to another user.
 ### Sub Stories:
 * The user should be presented with a form for composing an email with the subject line and content box filled with the contents from the email to be forwarded.
 * The field for the recipient's email address should be left blank to allow the user to enter the address of his intended recipient.
-* The user should be able to edit the email and add attachments as described in User Story 2.
+* The user should be able to edit the email.
 * The system should communicate with the MTA/backend appropriately when the user sends the email.
 
 ### Task Breakdown
@@ -78,8 +75,7 @@ As a prospective user, I want to be able to forward an email to another user.
 ### Acceptance Test:
 1. The correct form for composing an email appears with the content box and subject line filled when the forward button is pushed.
 2. The field for the recipient is not filled.
-3. The user can still edit and attach files to the email.
-4. The forwarded emails reach their intended receiver.
+3. The forwarded emails reach their intended receiver.
 
 
 
@@ -95,7 +91,7 @@ As a prospective user, I want to be able to search through the emails and view t
 
 ### Sub Stories:
 * Upon logging in, user must be provided with a text box to search for a specific keyword that could mail id/name/etc.
-* Upon searching, the system should communicate with the database and the user should be able to view the required information and access it.
+* Upon searching, the system should communicate with the database and the user should be able to view the requested information and access it.
 
 ### Task Breakdown
 * Create a field for text box for searching.
@@ -105,3 +101,27 @@ As a prospective user, I want to be able to search through the emails and view t
 1. A valid user should be able to enter a keyword in the text box.
 2. On clicking the search button, emails having the keyword should be displayed.
 3. On clicking any of the results, it should be accessed and viewed. 
+
+## User Story 5: Attachments
+
+
+As a prospective user, I want to be able to add attachments when sending emails and be able to receive attachments when sending emails.
+
+### Priority: High
+### Risk: High
+### Core Feature
+### Story Points:
+
+### Sub Stories:
+* When composing an email, the system should allow the user to add attachments.
+* When viewing an email, the system should allow the user to download attachments.
+
+### Task Breakdown
+* Develop a method to allow the user to add attachments when composing an email.
+* Develop a method to allow delivery of attachment when the user views an email.
+
+### Acceptance Test:
+1. A user can add attachments when sending an email.
+2. The email recipient will be able to access the attachments.
+3. A user can access attachments sent to them when viewing their emails. 
+
