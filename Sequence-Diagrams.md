@@ -1,4 +1,4 @@
-# Sequence Diagrams for User Stories:
+## Sequence Diagrams for User Stories:
 
 Below are the sequence diagrams for user stories 1-4(5 is still pending conceptualization) along with an auxiliary diagram:  
 
