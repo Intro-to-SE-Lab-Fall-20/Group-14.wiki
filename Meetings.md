@@ -35,3 +35,4 @@ This is the home of our meeting minutes.
 * Reviewed testing plan document
 * Planned to brainstorm ideas for testing document
 * Planned to run latest app build and find bugs
+* Planned to research Travis CI tool
