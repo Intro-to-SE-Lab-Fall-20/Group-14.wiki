@@ -29,3 +29,9 @@ This is the home of our meeting minutes.
 ## Meeting 6 - 9/22/2020
 * Planned to do class diagram
 * Discussed end goal for sprint 2
+
+## Meeting 7 - 10/8/2022
+* Broke out section responsibility for the presentation
+* Reviewed testing plan document
+* Planned to brainstorm ideas for testing document
+* Planned to run latest app build and find bugs
