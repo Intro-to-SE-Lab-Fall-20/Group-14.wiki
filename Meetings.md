@@ -30,9 +30,12 @@ This is the home of our meeting minutes.
 * Planned to do class diagram
 * Discussed end goal for sprint 2
 
-## Meeting 7 - 10/8/2022
+## Meeting 7 - 10/8/2020
 * Broke out section responsibility for the presentation
 * Reviewed testing plan document
 * Planned to brainstorm ideas for testing document
 * Planned to run latest app build and find bugs
 * Planned to research Travis CI tool
+
+## Meeting 8 - 10/20/2020
+* Worked on Test Plan document
