@@ -39,3 +39,6 @@ This is the home of our meeting minutes.
 
 ## Meeting 8 - 10/20/2020
 * Worked on Test Plan document
+* Planned to fix Class Diagram
+* Planned to work on demo during next meeting
+* Planned to ask TA about any pending question about the Test Plan document
