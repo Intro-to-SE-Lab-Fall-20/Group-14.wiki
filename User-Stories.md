@@ -125,3 +125,28 @@ As a prospective user, I want to be able to add attachments when sending emails 
 2. The email recipient will be able to access the attachments.
 3. A user can access attachments sent to them when viewing their emails. 
 
+## User Story 6: Acceptance Test Required
+
+
+As a developer, I should be able to pass all the acceptance tests and if not I should be able to fix the bugs.
+
+### Priority: High
+### Risk: High
+### Core Feature
+### Story Points:
+
+### Sub Stories:
+* When developing an email, the developer should be able to pass the acceptance tests for Registration and Login System.
+* When developing an email, the developer should be able to pass the acceptance tests for Composing, Editing, and Sending an Email.
+* When developing an email, the developer should be able to pass the acceptance tests for  Forwarding an Email.
+* When developing an email, the developer should be able to pass the acceptance tests for Viewing and Searching.
+* When developing an email, the developer should be able to pass the acceptance tests for Attachments.
+
+### Task Breakdown
+* Develop a method to pass the acceptance tests of all the user stories.
+* Completing the test plan document.
+
+
+
+
+
