@@ -42,3 +42,9 @@ This is the home of our meeting minutes.
 * Planned to fix Class Diagram
 * Planned to work on demo during next meeting
 * Planned to ask TA about any pending question about the Test Plan document
+
+## Meeting 9 - 10/21/2020
+* Finished class diagram
+* Practiced project demonstration
+* Finalized Test Plan document
+* Created milestone (user story 6)
