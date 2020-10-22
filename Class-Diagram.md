@@ -1,3 +1,3 @@
 Below is the class diagram for the email client.
 
-![classDiagram](https://user-images.githubusercontent.com/53537287/94205035-07515700-fe88-11ea-99e8-55f686ab7f90.png) 
+![image](https://user-images.githubusercontent.com/53537287/96808187-fbe94100-13dd-11eb-9578-48493ee5454d.png)
