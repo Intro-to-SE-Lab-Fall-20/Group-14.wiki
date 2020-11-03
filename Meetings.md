@@ -48,3 +48,7 @@ This is the home of our meeting minutes.
 * Practiced project demonstration
 * Finalized Test Plan document
 * Created milestone (user story 6)
+
+## Meeting 10 - 11/2/2020
+* Went over testing tool presentation
+* Checked status of email project with regards to sprint 4 requirements
