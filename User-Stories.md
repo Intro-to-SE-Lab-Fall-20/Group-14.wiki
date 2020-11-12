@@ -146,7 +146,46 @@ As a developer, I should be able to pass all the acceptance tests and if not I s
 * Develop a method to pass the acceptance tests of all the user stories.
 * Completing the test plan document.
 
+## User Story 7: Master Password and Note App
 
 
+As a prospective user, I should be able to access my notes or log into my email after signing in with a master password.
+
+### Priority: High
+### Risk: Medium
+### Core Feature
+### Story Points:
+
+### Sub Stories:
+* When accessing the site, user should be prompted to register with a master password or sign in with a master password.
+* Upon signing in the user should be able to access their notes, sign into their email, and change their master password.
+
+### Task Breakdown
+* Develop a registration and login system for a master password with the ability to change the master password.
+* Develop a notes-taking application.
+
+### Acceptance Test:
+1. A user can register and sign in with a master password.
+2. A user can change their master password.
+3. A user can access a notes-taking application and their emails. 
+
+## User Story 8: Limit Repeated Authentication
+
+
+Any prospective user should be have a limited number of attempts to sign in allowed before being required to wait a time period before further sign-in attempts.
+
+### Priority: High
+### Risk: Low
+### Core Feature
+### Story Points:
+
+### Sub Stories:
+* When a user fails to sign in after a fixed number of attempts, they shall not be able to attempt to sign in until a fixed period of time has passed.
+
+### Task Breakdown
+* Develop a system to prevent a user from attempting to sign in for a period of time after a fixed number of failures to sign in occur.
+
+### Acceptance Test:
+1. A user is locked out from signing in after a set number of failed attempts to sign in.
 
 
